@@ -1,0 +1,1 @@
+Summarized from the repository's [`docs/`](https://github.com/austinthedeveloper/arcade-racer/tree/main/docs), [`README.md`](https://github.com/austinthedeveloper/arcade-racer/blob/main/README.md) and [`CHANGELOG.md`](https://github.com/austinthedeveloper/arcade-racer/blob/main/CHANGELOG.md) as of v0.2.0 (2026-11-01). Where they differ, the repository is right.
