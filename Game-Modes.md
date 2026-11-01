@@ -60,8 +60,10 @@ testing or accessibility, without losing progress.
 | Zenith X | Finishing a whole tour from stage 1 |
 | Hauler | A secret: finish Palm Coast without touching traffic |
 
-Stages open as the tour reaches them. Paint colors by placing (CP-4) and mirror mode per stage won
-(WS-6) are planned and will hook into the same rules (`scripts/core/unlocks.gd`).
+Stages open as the tour reaches them. **Mirror mode:** win a stage and you can race it flipped
+left for right (curves, scenery and background) in Single Race, Time Attack and Free Drive: press
+Up on stage select to switch. Paint colors by placing (CP-4) are planned and will hook into the
+same rules (`scripts/core/unlocks.gd`).
 
 ## Save data
 

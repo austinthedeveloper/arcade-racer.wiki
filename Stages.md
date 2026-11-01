@@ -42,6 +42,11 @@ one class per stage.
   and shift on hills.
 - Ground kick-up by surface: dust, sand, snow, water or smoke.
 - Up to five power-ups in fixed spots.
+- A finish that runs into the next stage's colors and scenery; the results screen fades the sky
+  over to it before you go on (stage flow).
+- A mirrored version, flipped left for right, once you've won it (see [[Game Modes]]).
+- Distant tall sprites drawn from smaller, smoothed copies on one pixel grid, so far-off palms
+  and buildings don't shimmer (sprite LOD).
 
 ## Theme settings
 
@@ -62,6 +67,5 @@ To add a stage, see [[Adding Content]].
 
 ## Planned
 
-Mirror mode per stage (WS-6) and each stage's end
-dressing like the next one's start (WS-8). Road forks with a route choice, and bridges showing
+Road forks with a route choice, and bridges showing
 water under the road edge, are stretch goals.

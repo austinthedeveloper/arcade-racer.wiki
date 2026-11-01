@@ -25,8 +25,8 @@ docs stay the source of the wording.
 | Group | Done |
 |---|---|
 | RC | 11 / 12 |
-| WS | 9 / 11 |
-| CP | 1 / 11 |
+| WS | 11 / 11 |
+| CP | 2 / 11 |
 | WH | 6 / 10 |
 | PR | 13 / 13 |
 | MP | 8 / 8 |
@@ -43,15 +43,12 @@ Sizes: **S** a day or two, **M** about a week, **L** two weeks or more.
 | ID | Feature | Size | Needs |
 |---|---|---|---|
 | [RC-11](https://github.com/austinthedeveloper/arcade-racer/issues/26) | **Oncoming traffic and lane-change tells** on undivided roads | M | CP-6 |
-| [WS-6](https://github.com/austinthedeveloper/arcade-racer/issues/33) | **Mirror mode:** every stage flipped, unlocked per stage won | S | MP-4 |
-| [WS-8](https://github.com/austinthedeveloper/arcade-racer/issues/35) | **Stage flow:** each stage's end dresses like the next one's start | S | RC-5 |
 | [CP-1](https://github.com/austinthedeveloper/arcade-racer/issues/39) | **3D-to-sprite pipeline, Vega first:** low-poly Blender model, scripted renders at 7 steer x 3 pitch, pixel cleanup | L | |
 | [CP-2](https://github.com/austinthedeveloper/arcade-racer/issues/40) | **Roll-out to the other eleven cars** | L | CP-1 |
 | [CP-3](https://github.com/austinthedeveloper/arcade-racer/issues/41) | **Crash, slide and overlay frames,** per-car anchors in the manifest | M | CP-1 |
 | [CP-4](https://github.com/austinthedeveloper/arcade-racer/issues/42) | **Paint colors:** palette-swap shader, 4 to 6 per car, rivals in signature colors | M | CP-2 |
 | [CP-5](https://github.com/austinthedeveloper/arcade-racer/issues/43) | **Rival angle frames:** five rear frames per car | M | CP-1 |
 | [CP-6](https://github.com/austinthedeveloper/arcade-racer/issues/44) | **Traffic front views and light states** (brake, signals) | M | |
-| [CP-9](https://github.com/austinthedeveloper/arcade-racer/issues/46) | **Sprite LOD** to stop shimmer at distance | M | |
 | [CP-10](https://github.com/austinthedeveloper/arcade-racer/issues/47) | **Car select turntable** | M | CP-2 |
 | [CP-11](https://github.com/austinthedeveloper/arcade-racer/issues/48) | **UI art:** speedo, flame icons, callout starbursts, final logo, map art | M | |
 | [CP-12](https://github.com/austinthedeveloper/arcade-racer/issues/49) | **Legal pass:** no lookalikes at production size, license-safe fonts | S | CP-2 |
@@ -75,9 +72,9 @@ Sizes: **S** a day or two, **M** about a week, **L** two weeks or more.
 | Apr 2027 | Modes and polish | Time Attack, Free Drive, mirror mode, map select, turntable, assists, subtitles, manual gears, signing, legal pass | v0.7.0 (1.0 candidate) |
 
 Work has run well ahead of this plan: much of months 2, 3, 5 and 6 shipped in v0.1.0 and v0.2.0.
-Power slides, manual gears, road width and the map stage select landed after v0.2.0. What's
-left is mostly the car art pipeline (CP), force feedback and the wheel work (WH-3 to WH-8, EQ-11),
-and a few stage features (mirror mode and stage flow are in review).
+Power slides, manual gears, road width, the map stage select, mirror mode, stage flow and sprite
+LOD landed after v0.2.0. What's left is mostly the car art pipeline (CP), force feedback and the
+wheel work (WH-3 to WH-8, EQ-11), oncoming traffic (RC-11) and the performance numbers (EQ-7).
 
 ## Dependencies
 
