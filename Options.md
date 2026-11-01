@@ -52,6 +52,7 @@ page (on a wheel, the gas goes to the next page). BACK sits at the bottom of eve
 | Subtitles | The announcer's words at the top of the screen. On by default. |
 | Steering assist | Keys and pad: at speed, a gentle pull to the middle of your lane. Off by default. |
 | Braking assist | Brakes for you into corners you're taking too fast. Off by default. |
+| Gears | Automatic (the default) or manual: you shift through five gears for about 3% more top speed. |
 
 The HUD also has a colorblind-safe design (AC-4): position, timer state and power-up icons are
 told apart by shape and brightness, not hue alone.

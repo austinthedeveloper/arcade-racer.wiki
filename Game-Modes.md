@@ -1,6 +1,7 @@
 
 After the title screen comes the mode select: **Grand Tour**, **Single Race**, **Time Attack**,
-**Free Drive** and **Options**. Then stage select (postcards of each stage) and car select
+**Free Drive** and **Options**. Then stage select (each stage's postcard pinned on a map of the country, the tour route drawn
+between them, stages not reached yet dimmed) and car select
 (showroom pictures, stats, and the radio station).
 
 ```

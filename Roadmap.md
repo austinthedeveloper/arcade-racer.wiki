@@ -20,15 +20,15 @@ docs stay the source of the wording.
 | AC | [Options and accessibility](https://github.com/austinthedeveloper/arcade-racer/blob/main/docs/roadmap/07-options-and-accessibility.md) | Display, assists, sliders, colorblind HUD, subtitles, units |
 | EQ | [Engineering and quality](https://github.com/austinthedeveloper/arcade-racer/blob/main/docs/roadmap/08-engineering-and-quality.md) | Cleanup, tests, performance, releases, doc sync |
 
-## Status (after v0.2.0)
+## Status (2026-11-01)
 
 | Group | Done |
 |---|---|
-| RC | 9 / 12 |
-| WS | 8 / 11 |
+| RC | 11 / 12 |
+| WS | 9 / 11 |
 | CP | 1 / 11 |
 | WH | 6 / 10 |
-| PR | 12 / 13 |
+| PR | 13 / 13 |
 | MP | 8 / 8 |
 | AC | 8 / 8 |
 | EQ | 11 / 14 |
@@ -42,11 +42,8 @@ Sizes: **S** a day or two, **M** about a week, **L** two weeks or more.
 
 | ID | Feature | Size | Needs |
 |---|---|---|---|
-| [RC-8](https://github.com/austinthedeveloper/arcade-racer/issues/23) | **Power slide:** brake while steering at speed; tighter turn, small speed loss, squeal, smoke | M | WS-1 |
-| [RC-10](https://github.com/austinthedeveloper/arcade-racer/issues/25) | **Manual gears:** optional paddles or buttons, a small top-end advantage | S | WH-2 |
 | [RC-11](https://github.com/austinthedeveloper/arcade-racer/issues/26) | **Oncoming traffic and lane-change tells** on undivided roads | M | CP-6 |
 | [WS-6](https://github.com/austinthedeveloper/arcade-racer/issues/33) | **Mirror mode:** every stage flipped, unlocked per stage won | S | MP-4 |
-| [WS-7](https://github.com/austinthedeveloper/arcade-racer/issues/34) | **Road width and lane count** per segment, 2 to 6 lanes | M | |
 | [WS-8](https://github.com/austinthedeveloper/arcade-racer/issues/35) | **Stage flow:** each stage's end dresses like the next one's start | S | RC-5 |
 | [CP-1](https://github.com/austinthedeveloper/arcade-racer/issues/39) | **3D-to-sprite pipeline, Vega first:** low-poly Blender model, scripted renders at 7 steer x 3 pitch, pixel cleanup | L | |
 | [CP-2](https://github.com/austinthedeveloper/arcade-racer/issues/40) | **Roll-out to the other eleven cars** | L | CP-1 |
@@ -62,7 +59,6 @@ Sizes: **S** a day or two, **M** about a week, **L** two weeks or more.
 | [WH-4](https://github.com/austinthedeveloper/arcade-racer/issues/53) | **Known-wheel profiles** (G29, G920, G923, T150, T300, TMX, Fanatec, Moza) | S | |
 | [WH-5](https://github.com/austinthedeveloper/arcade-racer/issues/54) | **Windows wheel pass** and a compatibility table | S | WH-3 |
 | [WH-8](https://github.com/austinthedeveloper/arcade-racer/issues/57) | **Web gamepad check** | S | EQ-10 |
-| [PR-8](https://github.com/austinthedeveloper/arcade-racer/issues/66) | **Map stage select:** postcards on a map of the country | M | |
 | [EQ-7](https://github.com/austinthedeveloper/arcade-racer/issues/93) | **Performance budget** on a low-end Mac and a Windows laptop (probe built; machines not measured) | M | |
 | [EQ-10](https://github.com/austinthedeveloper/arcade-racer/issues/96) | **Web build check** on two browsers | S | WH-3 |
 | [EQ-11](https://github.com/austinthedeveloper/arcade-racer/issues/97) | **GDExtension build pipeline** for the FFB extension | M | |
@@ -79,8 +75,9 @@ Sizes: **S** a day or two, **M** about a week, **L** two weeks or more.
 | Apr 2027 | Modes and polish | Time Attack, Free Drive, mirror mode, map select, turntable, assists, subtitles, manual gears, signing, legal pass | v0.7.0 (1.0 candidate) |
 
 Work has run well ahead of this plan: much of months 2, 3, 5 and 6 shipped in v0.1.0 and v0.2.0.
-What's left is mostly the car art pipeline (CP), force feedback (WH-3, EQ-11) and a few racing and
-stage features.
+Power slides, manual gears, road width and the map stage select landed after v0.2.0. What's
+left is mostly the car art pipeline (CP), force feedback and the wheel work (WH-3 to WH-8, EQ-11),
+and a few stage features (mirror mode and stage flow are in review).
 
 ## Dependencies
 

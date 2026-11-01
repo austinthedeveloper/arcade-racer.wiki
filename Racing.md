@@ -39,10 +39,8 @@ no tire model; it's tuned for feel.
 | Drafting | Sit close behind a rival or a big vehicle to fill the slipstream meter, then get a short boost. |
 | Air | Crest a hill fast and the car leaves the road; bigger crests, bigger jumps. |
 | Collisions | Light contact with slower traffic is a bump and some speed lost. Hitting traffic or a roadside object head-on is a **big crash**: a tumble, and a respawn in the middle of the road about 2 s later at low speed. |
-| Gears | Automatic. Manual gears are planned (RC-10). |
-
-A power slide (brake while steering at speed: tighter turn, small speed loss, smoke) is planned
-(RC-8).
+| Gears | Automatic by default. Manual (Options > Accessibility): shift through five gears yourself, each with a rev limiter, for about 3% more top speed; the engine and tach follow your gear. |
+| Power slide | Brake while steering at speed to slide through a bend: a tighter turn for a little speed, squealing tires and smoke. Hold the steering to keep it going. |
 
 ## Rivals
 
@@ -58,7 +56,8 @@ rival dots on the progress bar.
 
 ## Traffic
 
-Traffic drives in four lanes in your direction. About 15% are big vehicles (semis, buses, RVs:
+Traffic drives in your direction, in lanes that follow the road's width: four on most roads, two
+through narrowings, six on the widest boulevards. About 15% are big vehicles (semis, buses, RVs:
 great for drafting, terrible to hit), about 10% are the stage's local vehicles, and the rest are
 cars. Locals include Skyline's double-decker, trolley, news truck and taxi, Timberline's log truck
 and street sweeper, and Harvest Valley's tractor and combine. The Traffic option sets light,

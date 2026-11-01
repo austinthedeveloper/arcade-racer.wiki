@@ -10,7 +10,8 @@ REMAP BUTTONS** (conflicts are flagged). The rest are fixed.
 | Steer | Left / Right or A / D | Left stick or D-pad | Wheel |
 | Gas | Up or W | Right trigger or A | Gas pedal |
 | Brake | Down or S | Left trigger, B or X | Brake pedal |
-| Nitro (3 per race; 4 in the Halo EV) | Space or Shift | RB or Y | Button picked during calibration |
+| Nitro (3 per race; 4 in the Halo EV) | Space or Shift | RB | Button picked during calibration |
+| Shift up / down (manual gears only) | E / Q | Y / LB | Bind the paddles in Remap |
 | Horn | H | L3 | Bind in Remap |
 | Change radio station | M | Bind in Remap | Bind in Remap |
 | Pause menu (resume, restart, options, quit to title) | Esc or P | Start | |
@@ -19,8 +20,11 @@ REMAP BUTTONS** (conflicts are flagged). The rest are fixed.
 | Input debug overlay | F1 | | |
 | Calibrate wheel | F2 | | |
 
-Shift up / down (E / Q, LB on a pad) and view (V, R3) are bindable but do nothing in play yet:
-manual gears (RC-10) aren't built and there's one camera.
+**Power slide:** brake while steering at speed, then keep the steering on. The car slides round
+tighter for a little speed; it ends when you straighten up.
+
+Shifting only does something with **Gears** set to manual (Options > Accessibility). View (V, R3)
+is bindable but does nothing yet: there's one camera.
 
 ## Menus
 

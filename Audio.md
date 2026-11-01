@@ -44,7 +44,7 @@ Loops should be seamless. The engine loops are pitch-shifted (about 56 Hz `engin
 |---|---|---|
 | `engine_low` | yes | Always; low revs, pitch follows the gears, fades out at high revs |
 | `engine_high` | yes | Fades in at high revs |
-| `skid` | yes | Hard braking at speed, full lock at speed, sliding after a crash |
+| `skid` | yes | Hard braking at speed, full lock at speed, a power slide, sliding after a crash |
 | `rival` | yes | The nearest rival's engine, louder the closer it is |
 | `offroad` | yes | Driving on dirt or grass, louder with speed |
 | `wind` | yes | From about 15% speed to full at top speed; quieter in the air |
@@ -88,6 +88,4 @@ Lines play one at a time: the finish and time up jump the queue, and a near miss
 moment has passed (2 s) is dropped. The music ducks 9 dB under each line. A recorded
 `sfx/vo_<id>.ogg` replaces a line; edit its words in `LINES` to match.
 
-## Not yet
-
-No power-slide sound, since power slides (RC-8) aren't built.
+A power slide squeals on the `skid` loop, from 60% at low speed to full at top speed.

@@ -31,6 +31,8 @@ one class per stage.
 ## What every stage has
 
 - Curves, S-curves, hills, crests, dips and jump crests (`Track.jump()`).
+- A road that changes width: Thunderhead's road works and the Timberline summit narrow to two
+  lanes, and Palm Coast's town and Skyline's downtown open out into six-lane boulevards.
 - Checkpoint gates, a start gantry, a finish line with a crowd.
 - Road-spanning sprites to drive through: tunnels, bridges, arches, race gates. Off the road you
   crash into their legs.
@@ -60,6 +62,6 @@ To add a stage, see [[Adding Content]].
 
 ## Planned
 
-Mirror mode per stage (WS-6), road width and lane count changes (WS-7), and each stage's end
+Mirror mode per stage (WS-6) and each stage's end
 dressing like the next one's start (WS-8). Road forks with a route choice, and bridges showing
 water under the road edge, are stretch goals.

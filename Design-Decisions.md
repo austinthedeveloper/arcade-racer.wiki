@@ -36,7 +36,7 @@ The roadmap docs list each group's open decisions with the default they assume u
 - **Racing:** a crashed rival respawns alongside like the player, so the field stays close. The
   slipstream meter stays visible.
 - **Stages:** each stage keeps one weather. Three parallax layers everywhere. The roadworks chicane
-  becomes a real narrowing once WS-7 lands.
+  is a real narrowing (WS-7).
 - **Cars:** Blender for the models. Paint recolors the body only. Concept-sheet traffic stays as
   production.
 - **Wheels:** the FFB extension builds for Linux but isn't tested there. Clutch pedals are ignored.

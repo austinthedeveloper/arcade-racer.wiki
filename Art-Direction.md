@@ -75,7 +75,7 @@ cleaned up straight from generated images.
   numbers. License-safe only.
 - **HUD:** analog speedo with a digital readout, chunky position number, a clock that pulses red
   under ten seconds, nitro as flame icons, a thin progress bar with rival dots.
-- **Menus:** stage select as postcards (a map of the country is planned, PR-8), car select with
+- **Menus:** stage select as postcards pinned on a map of the country, car select with
   showroom pictures (a turntable is planned, CP-10).
 - **Callouts:** GO!, CHECKPOINT!, TIME EXTENDED, NEAR MISS!, BIG AIR!, FINAL STRETCH, 1ST PLACE!
   on starbursts.
