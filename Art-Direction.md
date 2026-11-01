@@ -1,4 +1,3 @@
-# Art Direction
 
 **One line:** a sun-soaked, saturated, optimistic arcade postcard, rendered as scaled sprites on a
 pseudo-3D road. Full doc:

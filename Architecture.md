@@ -1,4 +1,3 @@
-# Architecture
 
 How a sprite-based pseudo-3D racer is built in Godot 4, with first-class wheel and pedal support.
 The full write-up, including the as-built notes per feature, is

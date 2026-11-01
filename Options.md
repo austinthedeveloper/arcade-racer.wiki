@@ -1,4 +1,3 @@
-# Options
 
 Pick **OPTIONS** on the title screen or from the pause menu. Options are saved to
 `user://settings.cfg` as soon as they change. The first row is a page bar: Left / Right flips the

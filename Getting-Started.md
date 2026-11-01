@@ -1,4 +1,3 @@
-# Getting Started
 
 ## Download a release
 

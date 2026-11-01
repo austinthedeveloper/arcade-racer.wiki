@@ -1,4 +1,3 @@
-# Cars
 
 Twelve original cars, all fictional: no real makes, badges or logos. They're defined in
 [`scripts/car/cars.gd`](https://github.com/austinthedeveloper/arcade-racer/blob/main/scripts/car/cars.gd).

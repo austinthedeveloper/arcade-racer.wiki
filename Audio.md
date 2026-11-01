@@ -1,4 +1,3 @@
-# Audio
 
 Every sound in the game is original, synthesized by `tools/make_audio.py`, so there is nothing to
 license: additive engines with uneven cylinder firing, struck-metal and glass modes for crashes,

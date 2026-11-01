@@ -1,4 +1,3 @@
-# Releases and Updates
 
 How a version of Sundown Run gets out, and the decisions behind it. Source:
 [`docs/10-releases.md`](https://github.com/austinthedeveloper/arcade-racer/blob/main/docs/10-releases.md)

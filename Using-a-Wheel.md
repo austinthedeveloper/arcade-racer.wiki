@@ -1,4 +1,3 @@
-# Using a Wheel
 
 Wheel-first controls are one of the game's design pillars: analog steering and pedals are
 first-class, not an afterthought.

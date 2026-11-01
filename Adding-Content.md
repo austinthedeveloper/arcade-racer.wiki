@@ -1,4 +1,3 @@
-# Adding Content
 
 Templates for adding a car, an element (roadside prop, traffic vehicle, road-spanning piece,
 power-up art) or a whole stage without rework. Each has two halves: an image-generation template

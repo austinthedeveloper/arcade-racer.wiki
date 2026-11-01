@@ -1,4 +1,3 @@
-# Testing
 
 No test addon: the project has its own small runner.
 

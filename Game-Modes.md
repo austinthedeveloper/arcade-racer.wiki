@@ -1,4 +1,3 @@
-# Game Modes
 
 After the title screen comes the mode select: **Grand Tour**, **Single Race**, **Time Attack**,
 **Free Drive** and **Options**. Then stage select (postcards of each stage) and car select

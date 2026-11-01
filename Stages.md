@@ -1,4 +1,3 @@
-# Stages
 
 A coast-to-coast run across an invented country. Each stage is point to point, with its own
 palette, background, roadside props, local traffic and clock. They're listed in tour order in

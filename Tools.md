@@ -1,4 +1,3 @@
-# Tools
 
 Everything in [`tools/`](https://github.com/austinthedeveloper/arcade-racer/tree/main/tools). The
 Python tools need `pip install -r tools/requirements.txt` (PIL, numpy, scipy).

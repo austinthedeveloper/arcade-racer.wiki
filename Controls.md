@@ -1,4 +1,3 @@
-# Controls
 
 Sundown Run plays with a keyboard, a gamepad, or a steering wheel with pedals. Nitro, shift up
 and down, horn, radio, pause and view can be rebound on every device: **Options > Controls >

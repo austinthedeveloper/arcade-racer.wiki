@@ -1,4 +1,3 @@
-# Known Bugs
 
 From [`docs/09-known-bugs-and-cleanup.md`](https://github.com/austinthedeveloper/arcade-racer/blob/main/docs/09-known-bugs-and-cleanup.md),
 a snapshot taken after the round 4/5 build (2026-10-30) and kept up to date as fixes landed. New

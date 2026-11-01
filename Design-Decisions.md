@@ -1,4 +1,3 @@
-# Design Decisions
 
 What's been decided, what's still open, and how the art got here. Sources:
 [`docs/04-open-questions.md`](https://github.com/austinthedeveloper/arcade-racer/blob/main/docs/04-open-questions.md),

@@ -1,4 +1,3 @@
-# Racing
 
 ## Design pillars
 

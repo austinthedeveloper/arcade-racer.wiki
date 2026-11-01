@@ -1,4 +1,3 @@
-# Roadmap: November 2026 to April 2027
 
 The six-month feature list lives in
 [`docs/roadmap/`](https://github.com/austinthedeveloper/arcade-racer/tree/main/docs/roadmap),
